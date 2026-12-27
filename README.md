@@ -1,17 +1,15 @@
-# Still & Light — Photography
+# My Series — Videos & Photo Stories
 
-A responsive photo-gallery starter site, ready for GitHub Pages. It includes a sample gallery and a click-to-enlarge lightbox.
+A public starter page for showcasing video series and photo stories. It is not a working membership paywall yet: the cards are placeholders, and no payment or private video access is configured.
 
-## Make it yours
+## Customize the page
 
-- In `index.html`, change **Still & Light**, the headline, descriptions, captions, and contact email (`hello@example.com`).
-- Replace each sample photo URL in the gallery with your own image URL. If you'd rather add image files to this repository, put them in an `images/` folder and use paths like `images/photo-1.jpg`.
-- Change the colors and layout in `styles.css` if you like.
+Edit `index.html` to change the title, descriptions, series names, and photos. Replace the sample Unsplash image URLs with photos you have permission to publish. Do not put private videos, passwords, or payment API keys in this public repository.
 
-This repository is public, so anything you add here—including photos—will be visible to everyone. The sample images are served by Unsplash; replace them with photos you have permission to publish.
+## Free site hosting
 
-## Publish for free
+The included workflow deploys to GitHub Pages on pushes to `main`. The first run tries to enable Pages. If GitHub asks you to choose a source, go to **Settings → Pages** and select **GitHub Actions**. The public URL is `https://samulaka.github.io/photo-gallery/` after a successful deployment.
 
-The included workflow deploys the site to GitHub Pages whenever you push to `main`. In the repository, open **Settings → Pages**, choose **GitHub Actions** as the build and deployment source if prompted, then check the **Actions** tab for the first deployment. The site will be available at:
+## Before taking subscriptions
 
-`https://samulaka.github.io/photo-gallery/`
+A real paywall needs a payment API integration, server-side payment verification, member accounts, and private video delivery. The website must never unlock videos just because a browser says payment succeeded. Confirm with MTN that your Rwanda merchant account can use online MoMo Collection API and how monthly payments work. Keep API credentials in a secure backend's secret settings, never in this repository. Payment processing and private video storage may have fees.

@@ -3,96 +3,72 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f5f0">
-  <meta name="description" content="A simple photography gallery for favorite places and moments.">
-  <title>Still & Light — Photography</title>
+  <meta name="theme-color" content="#10130f">
+  <meta name="description" content="Video series and photo stories in one place.">
+  <title>My Series — Videos & Photo Stories</title>
   <link rel="preconnect" href="https://images.unsplash.com">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="topbar">
-    <a class="wordmark" href="#home" aria-label="Still and Light home">STILL <span>&</span> LIGHT</a>
+    <a class="wordmark" href="#home">MY <span>SERIES</span></a>
     <nav aria-label="Main navigation">
-      <a href="#gallery">Gallery</a>
-      <a href="#about">About</a>
-      <a class="contact-link" href="mailto:hello@example.com">Get in touch <span aria-hidden="true">↗</span></a>
+      <a href="#videos">Videos</a>
+      <a href="#photos">Photos</a>
+      <a class="join-link" href="#membership">Membership <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
   <main id="home">
-    <section class="intro" aria-labelledby="page-title">
-      <p class="eyebrow">A COLLECTION OF MOMENTS</p>
-      <h1 id="page-title">The world, <em>as I see it.</em></h1>
-      <p class="intro-copy">Little details, wide-open places, and the light in between.</p>
-      <a class="scroll-link" href="#gallery">EXPLORE THE GALLERY <span aria-hidden="true">↓</span></a>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A HOME FOR MY STORIES</p>
+        <h1>Watch the series.<br><em>See the world.</em></h1>
+        <p class="intro-copy">Original videos, ongoing series, and photo stories—all together in one place.</p>
+        <a class="button" href="#videos">Explore the collection <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Sample landscape photograph"></div>
     </section>
 
-    <section class="gallery-section" id="gallery" aria-label="Photo gallery">
-      <div class="section-heading">
-        <div><p class="eyebrow">SELECTED PHOTOGRAPHS</p><h2>Recent favorites</h2></div>
-        <p class="photo-count">01 — 06</p>
+    <section class="content-section" id="videos">
+      <div class="section-heading"><div><p class="eyebrow">WATCH</p><h2>Video series</h2></div><p class="section-note">New episodes and stories</p></div>
+      <div class="video-grid">
+        <article class="video-card">
+          <div class="video-art art-one"><span class="play" aria-hidden="true">▶</span><span class="tag">SERIES 01</span></div>
+          <p class="card-kicker">VIDEO SERIES</p><h3>Your first series</h3><p class="card-copy">Add a short description of your episodes here.</p>
+        </article>
+        <article class="video-card">
+          <div class="video-art art-two"><span class="play" aria-hidden="true">▶</span><span class="tag">LATEST</span></div>
+          <p class="card-kicker">NEW EPISODES</p><h3>Stories from the road</h3><p class="card-copy">Introduce another video collection or upcoming series.</p>
+        </article>
+        <article class="video-card">
+          <div class="video-art art-three"><span class="play" aria-hidden="true">▶</span><span class="tag">COMING SOON</span></div>
+          <p class="card-kicker">BEHIND THE SCENES</p><h3>More to come</h3><p class="card-copy">Use this space for previews and announcements.</p>
+        </article>
       </div>
-      <div class="gallery-grid">
-        <button class="photo-card photo-tall" type="button" data-full="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1800&q=85" data-caption="Quiet mornings in the mountains">
-          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1000&q=80" alt="A peaceful mountain lake at sunrise" loading="lazy">
-          <span class="photo-caption"><span>Quiet mornings</span><small>Nature · 2025</small></span>
-        </button>
-        <button class="photo-card" type="button" data-full="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1800&q=85" data-caption="First light over the hills">
-          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1000&q=80" alt="Golden sunrise spreading over rolling hills" loading="lazy">
-          <span class="photo-caption"><span>First light</span><small>Landscape · 2025</small></span>
-        </button>
-        <button class="photo-card" type="button" data-full="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=85" data-caption="Somewhere along the coast">
-          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80" alt="A person taking in a vast coastal landscape" loading="lazy">
-          <span class="photo-caption"><span>Along the coast</span><small>Travel · 2025</small></span>
-        </button>
-        <button class="photo-card" type="button" data-full="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=1800&q=85" data-caption="A little green escape">
-          <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=1000&q=80" alt="Sunlit green meadow and trees" loading="lazy">
-          <span class="photo-caption"><span>A green escape</span><small>Nature · 2025</small></span>
-        </button>
-        <button class="photo-card photo-wide" type="button" data-full="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=1800&q=85" data-caption="Where the trail leads">
-          <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=1400&q=80" alt="A mountain range reflected in a still alpine lake" loading="lazy">
-          <span class="photo-caption"><span>Where the trail leads</span><small>Outdoors · 2025</small></span>
-        </button>
-        <button class="photo-card" type="button" data-full="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1800&q=85" data-caption="The long way home">
-          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1000&q=80" alt="A winding road crossing an open landscape" loading="lazy">
-          <span class="photo-caption"><span>The long way home</span><small>Travel · 2025</small></span>
-        </button>
-      </div>
-      <p class="sample-note">Sample photos are loaded from Unsplash. Replace them with your own images when you're ready.</p>
+      <p class="setup-note">These are starter cards, not playable videos. Add your own videos after secure member access is set up.</p>
     </section>
 
-    <section class="about" id="about">
-      <p class="eyebrow">A NOTE ABOUT THIS SPACE</p>
-      <h2>Photography is how I remember <em>being there.</em></h2>
-      <p>This is a small home for the images, places, and moments I want to keep. Thanks for stopping by.</p>
-      <a class="about-link" href="mailto:hello@example.com">Say hello <span aria-hidden="true">↗</span></a>
+    <section class="content-section photos" id="photos">
+      <div class="section-heading"><div><p class="eyebrow">LOOK</p><h2>Photo stories</h2></div><p class="section-note">A few moments worth keeping</p></div>
+      <div class="photo-grid">
+        <figure><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1100&q=80" alt="A quiet mountain lake at sunrise" loading="lazy"><figcaption>Quiet mornings <span>Nature</span></figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1100&q=80" alt="Golden sunrise over rolling hills" loading="lazy"><figcaption>First light <span>Landscapes</span></figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=1100&q=80" alt="Mountains reflected in an alpine lake" loading="lazy"><figcaption>Where the trail leads <span>Travel</span></figcaption></figure>
+      </div>
+      <p class="setup-note">Sample images are loaded from Unsplash. Replace them with photos you have permission to publish.</p>
+    </section>
+
+    <section class="membership" id="membership">
+      <p class="eyebrow">MEMBERSHIP</p>
+      <h2>More stories, for members.</h2>
+      <p>Membership is planned as a monthly subscription paid with MTN MoMo. Payment and private video access are not connected yet, so this page does not currently charge visitors or unlock content.</p>
+      <span class="button button-disabled" aria-disabled="true">Membership setup in progress</span>
+      <p class="small-note">Never upload private videos or payment API keys to this public site.</p>
     </section>
   </main>
 
-  <footer><span>© <span id="year"></span> Still & Light</span><span>Made with care, shared with the world.</span></footer>
-
-  <dialog class="lightbox" aria-label="Expanded photograph">
-    <button class="lightbox-close" type="button" aria-label="Close photo">×</button>
-    <img alt="">
-    <p></p>
-  </dialog>
-  <script>
-    const lightbox = document.querySelector('.lightbox');
-    const lightboxImage = lightbox.querySelector('img');
-    const lightboxCaption = lightbox.querySelector('p');
-    document.querySelectorAll('.photo-card').forEach((card) => {
-      card.addEventListener('click', () => {
-        lightboxImage.src = card.dataset.full;
-        lightboxImage.alt = card.querySelector('img').alt;
-        lightboxCaption.textContent = card.dataset.caption;
-        lightbox.showModal();
-      });
-    });
-    lightbox.querySelector('.lightbox-close').addEventListener('click', () => lightbox.close());
-    lightbox.addEventListener('click', (event) => {
-      if (event.target === lightbox) lightbox.close();
-    });
-    document.querySelector('#year').textContent = new Date().getFullYear();
-  </script>
+  <footer><span>© <span id="year"></span> My Series</span><span>Video series & photo stories</span></footer>
+  <script>document.querySelector('#year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
