@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f0">
+  <meta name="description" content="A simple photography gallery for favorite places and moments.">
+  <title>Still & Light — Photography</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="Still and Light home">STILL <span>&</span> LIGHT</a>
+    <nav aria-label="Main navigation">
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About</a>
+      <a class="contact-link" href="mailto:hello@example.com">Get in touch <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">A COLLECTION OF MOMENTS</p>
+      <h1 id="page-title">The world, <em>as I see it.</em></h1>
+      <p class="intro-copy">Little details, wide-open places, and the light in between.</p>
+      <a class="scroll-link" href="#gallery">EXPLORE THE GALLERY <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="gallery-section" id="gallery" aria-label="Photo gallery">
+      <div class="section-heading">
+        <div><p class="eyebrow">SELECTED PHOTOGRAPHS</p><h2>Recent favorites</h2></div>
+        <p class="photo-count">01 — 06</p>
+      </div>
+      <div class="gallery-grid">
+        <button class="photo-card photo-tall" type="button" data-full="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1800&q=85" data-caption="Quiet mornings in the mountains">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1000&q=80" alt="A peaceful mountain lake at sunrise" loading="lazy">
+          <span class="photo-caption"><span>Quiet mornings</span><small>Nature · 2025</small></span>
+        </button>
+        <button class="photo-card" type="button" data-full="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1800&q=85" data-caption="First light over the hills">
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1000&q=80" alt="Golden sunrise spreading over rolling hills" loading="lazy">
+          <span class="photo-caption"><span>First light</span><small>Landscape · 2025</small></span>
+        </button>
+        <button class="photo-card" type="button" data-full="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=85" data-caption="Somewhere along the coast">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80" alt="A person taking in a vast coastal landscape" loading="lazy">
+          <span class="photo-caption"><span>Along the coast</span><small>Travel · 2025</small></span>
+        </button>
+        <button class="photo-card" type="button" data-full="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=1800&q=85" data-caption="A little green escape">
+          <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=1000&q=80" alt="Sunlit green meadow and trees" loading="lazy">
+          <span class="photo-caption"><span>A green escape</span><small>Nature · 2025</small></span>
+        </button>
+        <button class="photo-card photo-wide" type="button" data-full="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=1800&q=85" data-caption="Where the trail leads">
+          <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=1400&q=80" alt="A mountain range reflected in a still alpine lake" loading="lazy">
+          <span class="photo-caption"><span>Where the trail leads</span><small>Outdoors · 2025</small></span>
+        </button>
+        <button class="photo-card" type="button" data-full="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1800&q=85" data-caption="The long way home">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1000&q=80" alt="A winding road crossing an open landscape" loading="lazy">
+          <span class="photo-caption"><span>The long way home</span><small>Travel · 2025</small></span>
+        </button>
+      </div>
+      <p class="sample-note">Sample photos are loaded from Unsplash. Replace them with your own images when you're ready.</p>
+    </section>
+
+    <section class="about" id="about">
+      <p class="eyebrow">A NOTE ABOUT THIS SPACE</p>
+      <h2>Photography is how I remember <em>being there.</em></h2>
+      <p>This is a small home for the images, places, and moments I want to keep. Thanks for stopping by.</p>
+      <a class="about-link" href="mailto:hello@example.com">Say hello <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> Still & Light</span><span>Made with care, shared with the world.</span></footer>
+
+  <dialog class="lightbox" aria-label="Expanded photograph">
+    <button class="lightbox-close" type="button" aria-label="Close photo">×</button>
+    <img alt="">
+    <p></p>
+  </dialog>
+  <script>
+    const lightbox = document.querySelector('.lightbox');
+    const lightboxImage = lightbox.querySelector('img');
+    const lightboxCaption = lightbox.querySelector('p');
+    document.querySelectorAll('.photo-card').forEach((card) => {
+      card.addEventListener('click', () => {
+        lightboxImage.src = card.dataset.full;
+        lightboxImage.alt = card.querySelector('img').alt;
+        lightboxCaption.textContent = card.dataset.caption;
+        lightbox.showModal();
+      });
+    });
+    lightbox.querySelector('.lightbox-close').addEventListener('click', () => lightbox.close());
+    lightbox.addEventListener('click', (event) => {
+      if (event.target === lightbox) lightbox.close();
+    });
+    document.querySelector('#year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
